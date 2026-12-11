@@ -85,3 +85,4 @@ Community forum: https://ero-games.forumotion.com/f21-queen-of-stars-hack
 ## Keywords
 
 *queen of stars mod, queen of stars mod download, queen of stars unlocked, queen of stars full version, queen of stars mod menu, queen of stars mod pc, queen of stars hack, queen of stars unlimited gems, queen of stars all scene, queen of stars*
+ 
